@@ -23,7 +23,7 @@
 
 ## About Me
 
-I'm a DevOps / DevSecOps Engineer with 5+ years of experience working across cloud infrastructure, CI/CD, Kubernetes, automation, security, and production operations on AWS and Azure.
+I'm a DevOps / DevSecOps Engineer with 3 years of experience working across cloud infrastructure, CI/CD, Kubernetes, automation, security, and production operations on AWS and Azure.
 
 My work focuses on Infrastructure as Code, deployment automation, GitOps, secure software delivery, observability, and reliability.
 
