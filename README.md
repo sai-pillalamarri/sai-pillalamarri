@@ -95,26 +95,6 @@ I enjoy troubleshooting systems from symptom to root cause, then improving the p
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-## Career Snapshot
-
-### Wipro — DevSecOps Engineer
-
-**Jun 2023 – Present**
-
-Working across AWS, Kubernetes, Terraform, GitHub Actions, Argo CD, security controls, observability, incident response, and infrastructure automation.
-
-My focus includes secure application delivery, reusable infrastructure, production reliability, platform automation, troubleshooting, and reducing manual operational work.
-
-### Virtusa — DevOps Engineer
-
-**Apr 2021 – Mar 2023**
-
-Worked across Azure and AWS environments using Azure DevOps, Jenkins, Terraform, Ansible, Docker, CloudWatch, Azure Monitor, Bash, and Python.
-
-Supported CI/CD, infrastructure provisioning, deployment automation, releases, monitoring, backup, troubleshooting, and day-to-day production operations.
-
-## Featured Engineering Projects
-
 ### AS Bank
 
 An independent DevOps / DevSecOps engineering project built around a banking-style microservices platform.
